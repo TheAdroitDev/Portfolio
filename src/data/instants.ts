@@ -11,16 +11,9 @@ export interface Instant {
 export const INSTANTS: Instant[] = [
   {
     id: "1",
-    title: "New Freelance Section",
-    image: "/instants/freelance.png",
-    caption: "Shows all of my freelance work till now",
-    createdAt: new Date().toISOString(),
-  },
-  {
-    id: "2",
-    title: "Claude doing AEO, SEO and GEO of this website 👽",
-    image: "/instants/claude-seo.jpg",
-    caption: "Did the most important thing; SEO",
+    title: "Dossier",
+    image: "/instants/dossier.png",
+    caption: "Creating a desktop application for managing and organizing files efficiently.",
     createdAt: new Date().toISOString(),
   },
 ];
