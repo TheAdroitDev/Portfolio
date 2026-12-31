@@ -97,7 +97,7 @@ export function Blogs() {
                     alt={blog.title}
                     width={200}
                     height={112}
-                    className="object-cover"
+                    className="h-28 w-[200px] object-cover"
                   />
                 </motion.div>
               )}
