@@ -192,13 +192,28 @@ export function LearningContent({ learning }: { learning: Learning }) {
 
         // Blockquotes
         if (block.trim().startsWith("> ")) {
-          const quoteText = block.trim().replace(/^>\s+/, "");
+          // "> quote - Author" puts the author on its own line, same as blogs
+          const [quoteText, ...authorParts] = block.trim().replace(/^>\s+/, "").split(" - ");
+          const author = authorParts.join(" - ").trim();
           elements.push(
             <blockquote
               key={currentKey}
               className="my-8 border-l-2 border-border pl-5 italic text-[16px] leading-relaxed text-foreground/90 font-(family-name:--font-instrument-serif)"
             >
-              {parseInlineContent(quoteText)}
+              {/* Each extra "> " line in the quote gets its own spaced line */}
+              {quoteText.split(/\n>\s*/).map((line, j) => (
+                <span key={j} className={j > 0 ? "mt-3 block" : "block"}>
+                  {parseInlineContent(line)}
+                </span>
+              ))}
+              {author && (
+                <div className="flex items-center justify-end gap-3 pt-4 not-italic">
+                  <div className="h-[1px] w-24 sm:w-48 bg-border/40" />
+                  <span className="text-xs sm:text-sm font-sans font-medium text-muted-foreground/80">
+                    {author}
+                  </span>
+                </div>
+              )}
             </blockquote>
           );
           return;
