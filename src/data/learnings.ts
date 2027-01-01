@@ -371,5 +371,192 @@ That's the cheapest, most powerful marketing there is.
 Word of mouth from someone who genuinely got value costs you nothing and converts better than any ad.
 
 All the best :)
+	`},
+	{
+		title: "Where I was?",
+		slug: "where-i-was",
+		summary:
+			"Reflecting on my journey and the lessons learned along the way.",
+		date: "2027-01-01",
+		thumbnail: "/learnings/where-i-was/thumbnail-4.png",
+		content: `
+It's 1st January.
+
+Everyone is posting their wins today.
+
+So let me post the truth.
+
+2026 was an average year for me.
+
+Not bad. Not great. Just average.
+
+Health? Average.
+
+Consistency? Below average, if I am being honest.
+
+Knowledge? That one went up. A lot.
+
+## The good part
+
+I dedicated the first 6 months to the [Cohort](https://github.com/TheAdroitDev/ChaiCode-Cohort-2026).
+
+I learned a lot there. I did networking. I made a few friends along the way.
+
+Ngl, the friends part was underrated.
+
+You can learn code from anywhere. But people who are building at the same time as you? That hits different.
+
+My thinking also changed.
+
+Earlier I used to ask, "How do I build this?"
+
+Now I ask, "Should I even build it like this?"
+
+Architecture decisions, system design, tradeoffs. I am not an expert. But I am much better than the guy who started 2026.
+
+And I finally worked on the projects I was postponing for weeks.
+
+Weeks.
+
+Which brings me to the real problem.
+
+## The part I don't like talking about
+
+I don't lack ambition.
+
+I have too much of it.
+
+New idea at night. Full motivation. Already imagining the launch tweet.
+
+Next morning? Gone.
+
+> I start, but I don't end.
+
+And sometimes I don't even start.
+
+I tell myself I am waiting for the perfect time.
+
+The perfect time never came.
+
+It was never going to.
+
+"Tomorrow."
+
+"Day after tomorrow."
+
+"From Monday, pakka."
+
+You know this Monday. You have met this Monday.
+
+And the worst part is that procrastination doesn't feel like failure.
+
+It feels like planning.
+
+That's why it is so dangerous. You lose the whole year and you never notice the day you lost it.
+
+## What I understood
+
+**Motivation is a guest. Consistency lives in the house.**
+
+Motivation comes, eats your snacks and leaves.
+
+Consistency does the dishes.
+
+I kept waiting for the guest.
+
+So this year I am not chasing motivation. I just want to show up. Even on the boring days. Especially on the boring days.
+
+A bad day of work is still better than a perfect plan for tomorrow.
+
+## Vision for 2027
+
+### 1. Get better at communication
+
+You can be the best dev in the room. If you can't explain it, nobody knows.
+
+So I am going to post videos on [X](https://x.com/theadroitdev) and [LinkedIn](https://www.linkedin.com/in/shivam-verma-079780312/).
+
+The first few will be cringe. I know.
+
+Posting them anyway.
+
+### 2. Experiment, and keep track of it
+
+Curiosity is the best skill you can have in this **AI Era**.
+
+But curiosity without a stop button is just 47 open tabs.
+
+So: try things, write down what I learned, move on.
+
+### 3. Network like it's the only option left
+
+A product without distribution is like a car without a driver.
+
+Looks good. Goes nowhere.
+
+Same for a developer, btw.
+
+### 4. Get a job
+
+Yeah, I said it.
+
+Ik the market is cooked.
+
+But crying about the market never got anyone hired.
+
+Try, try, and don't cry.
+
+### 5. Take care of my body
+
+No trash food. Clean diet. Exercise.
+
+You can't ship if you can't even sit straight.
+
+And the list goes on... XD
+
+## Why there is a mountain at the top
+
+That's **Kailash**.
+
+People don't go there to conquer it.
+
+They walk around it. Slowly. One step, then the next one.
+
+Nobody claps in the middle of that walk. They keep walking anyway.
+
+That's what I want from 2027.
+
+
+Just one more step than yesterday.
+
+## One last thing
+
+I don't have a 12-step system for this.
+
+No fancy Notion template. No 5 AM club.
+
+Just one rule for 2027, and it's not even mine:
+
+> Take up one idea. Make that one idea your life
+> think of it, dream of it, live on that idea.
+> Let the brain, muscles, nerves, every part of your body, be full of that idea, and just leave every other idea alone.
+> This is the way to success. - Swami Vivekananda
+
+
+If I get only this one right, 2027 is already better than 2026.
+
+And if you are also waiting for the perfect time, bro, this is it.
+
+It's not coming with better lighting.
+
+Start small. Start badly. Just start.
+
+And then, please, finish it.
+
+See you on 1st January 2028. Let's see who stayed consistent :)
+
+Happy New Year, and all the best.
+
+> Thank you for reading 💖
 	`}
 ].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
